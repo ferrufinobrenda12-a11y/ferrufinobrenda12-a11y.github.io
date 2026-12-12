@@ -1,0 +1,615 @@
+/* Brenda Ferrufino Perez
+   styles.css
+   December 9, 2026 */
+
+/* CSS Reset */
+body, header, nav, main, footer, h1, h2, h3, p, div, ul, li, img, iframe, article, section, aside, figure, figcaption, table, caption, thead, tbody, tr, th, td, form, fieldset, legend {
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* Style rules for responsive images */
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* Style rules for mobile viewport */
+
+/* Style rules for body */
+body {
+    background-color: #f2f4f7;
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    color: #142b45;
+}
+
+/* Style rules for header */
+header {
+    background-color: #142b45;
+    color: #ffffff;
+    text-align: center;
+    padding: 5%;
+}
+
+header img {
+    width: 150px;
+    margin: 0 auto;
+}
+
+header h1 {
+    font-size: 1.6em;
+    padding: 2%;
+}
+
+header figcaption {
+    font-size: 1.1em;
+    color: #b8d8f0;
+    padding-top: 2%;
+}
+
+/* Style rules for mobile navigation */
+nav {
+    background-color: #142b45;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    display: none;
+}
+
+nav li {
+    display: block;
+    font-size: 1.1em;
+    border-top: 1px solid #b8d8f0;
+}
+
+nav li a {
+    display: block;
+    color: #ffffff;
+    padding: 0.8em;
+    text-decoration: none;
+}
+
+nav li a:hover {
+    background-color: #b8d8f0;
+    color: #142b45;
+}
+
+.menu-icon {
+    display: block;
+    background-color: #142b45;
+    color: #ffffff;
+    font-size: 2em;
+    border: none;
+    padding: 10px 20px;
+    margin-left: auto;
+    cursor: pointer;
+}
+
+/* Display navigation when hamburger menu is open */
+#nav-links.open {
+    display: block;
+}
+
+/* Style rule for hamburger menu keyboard focus */
+.menu-icon:focus-visible {
+    outline: 2px solid #b8d8f0;
+    outline-offset: -4px;
+}
+
+/* Style rules for main content */
+main {
+    background-color: #ffffff;
+    padding: 5%;
+    font-size: 1em;
+    line-height: 1.6;
+}
+
+main h2 {
+    font-size: 1.5em;
+    margin-bottom: 3%;
+}
+
+main h3 {
+    margin-top: 2%;
+    margin-bottom: 1%;
+}
+
+main p {
+    margin-bottom: 1em;
+}
+
+main ul {
+    margin-left: 2em;
+}
+
+a {
+    color: #142b45;
+    text-decoration: none;
+}
+
+a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+/* Style rules for ID selectors */
+#about {
+    padding: 2%;
+}
+
+#contact {
+    text-align: center;
+    padding: 2%;
+}
+
+#contact iframe {
+    width: 100%;
+    max-width: 600px;
+    height: 300px;
+    display: block;
+    margin: 3% auto;
+    border-radius: 8px;
+}
+
+/* Style rules for class selectors */
+.skills {
+    background-color: #f2f4f7;
+    padding: 3%;
+    border-radius: 8px;
+}
+
+.round {
+    border-radius: 50%;
+}
+
+/* Style rules for project grid */
+.project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+/* Style rules for project cards */
+.project {
+    background-color: #f2f4f7;
+    padding: 5%;
+    border-radius: 8px;
+    border-left: 4px solid #142b45;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project h3 {
+    margin-bottom: 10px;
+}
+
+/* Style rules for future projects */
+.future-projects {
+    background-color: #b8d8f0;
+    padding: 4%;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+/* Style rules for viewport-specific content */
+.mobile {
+    display: block;
+}
+
+.tablet-desktop {
+    display: none;
+}
+
+/* Style rule for GitHub links */
+.github-link {
+    display: inline-block;
+    background-color: #142b45;
+    color: #ffffff;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* Style rules for technological proficiencies */
+.proficiencies {
+    margin-top: 5%;
+}
+
+/* Style rules for table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.85em;
+    margin: 3% auto;
+    overflow-wrap: anywhere;
+}
+
+/* Style rules for table caption */
+caption {
+    font-size: 1.2em;
+    font-weight: bold;
+    padding: 2%;
+}
+
+/* Style rules for table cells */
+th, td {
+    border: 1px solid #142b45;
+    padding: 8px;
+    text-align: left;
+}
+
+/* Style rules for table headings */
+th {
+    background-color: #142b45;
+    color: #ffffff;
+}
+
+/* Style rules for alternating table rows */
+tbody tr:nth-child(even) {
+    background-color: #f2f4f7;
+}
+
+/* Style rules for contact form section */
+#contact-form {
+    margin-top: 5%;
+    padding: 3%;
+    background-color: #f2f4f7;
+    border-radius: 8px;
+}
+
+/* Style rule for form */
+form {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Style rules for fieldset */
+fieldset {
+    padding: 3%;
+    min-width: 0;
+}
+
+/* Style rules for legend */
+legend {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #142b45;
+}
+
+/* Style rules for form Labels */
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* Style rules for form controls */
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #142b45;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 1em;
+    color: #142b45;
+}
+
+/* Style rule for textarea */
+textarea {
+    resize: vertical;
+}
+
+/* Style rules for submit button */
+#submit {
+    display: block;
+    width: 100%;
+    margin: 3% auto;
+    background-color: #142b45;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    padding: 12px;
+}
+
+/* Style rules for keyboard focus */
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+    outline: 2px solid #142b45;
+    outline-offset: 3px;
+}
+
+/* Style rules for footer */
+footer {
+    background-color: #142b45;
+    color: #ffffff;
+    text-align: center;
+    padding: 4%;
+    font-size: 0.85em;
+    overflow-wrap: break-word;
+}
+
+footer p {
+    margin: 0.5em;
+}
+
+footer a {
+    color: #b8d8f0;
+    text-decoration: none;
+}
+
+/* Style rules for social media icon */
+.social {
+    margin-top: 3%;
+}
+
+.social a {
+    display: inline-block;
+    padding: 8px;
+}
+
+.social img {
+    width: 32px;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* Media Query for Tablet Viewport */
+@media screen and (min-width: 768px) {
+
+    /* Show tablet-desktop content and hide mobile content */
+    .tablet-desktop {
+        display: block;
+    }
+
+    .mobile {
+        display: none;
+    }
+    
+    /* Style rules for header */
+    header {
+        padding: 3%;
+    }
+
+    header img {
+        width: 180px;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    header figcaption {
+        font-size: 1.2em;
+    }
+
+    /* Style rules for navigation */
+    /* Hide Hamburger menu on larger viewports */
+    .menu-icon {
+        display: none;
+    }
+
+    /* Display navigation links on Larger viewports */
+    #nav-links, #nav-links.open {
+        display: block;
+    }
+
+    nav li {
+        display: inline-block;
+        border-top: none;
+    }
+
+    nav li a {
+        padding: 0.8em 1.5em;
+    }
+
+    /* Style rules for main content */
+    main {
+        padding: 4%;
+    }
+
+    main h2 {
+        font-size: 1.8em;
+    }
+
+    /* Style rule for skills */
+    .skills ul {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    /* Style rule for map */
+    #contact iframe {
+        height: 400px;
+    }
+
+    /* Style rule for project grid */
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Style rule for table */
+    table {
+        font-size: 1em;
+        width: 95%;
+    }
+
+    th, td {
+        padding: 12px;
+    }
+
+    caption {
+        font-size: 1.4em;
+    }
+
+    /* Style rules for form */
+    form {
+        width: 85%;
+    }
+
+    fieldset {
+        padding: 4%;
+    }
+
+    legend {
+        font-size: 1.4em;
+    }
+
+    #submit {
+        width: 50%;
+    }
+
+    /* Style rules for social media */
+    .social {
+        margin-top: 2%;
+    }
+
+    .social img {
+        width: 36px;
+    }
+}
+
+/* Media Query for Desktop Viewport */
+@media screen and (min-width: 1024px) {
+
+    /* Style rules for header */
+    header {
+        padding: 2%;
+    }
+
+    header img {
+        width: 200px;
+    }
+
+    header h1 {
+        font-size: 2.5em;
+    }
+
+    header figcaption {
+        font-size: 1.4em;
+    }
+
+    /* Style rules for navigation */
+    nav li {
+        font-size: 1.2em;
+    }
+
+    nav li a {
+        padding: 1em 2em;
+    }
+
+    nav li a:hover {
+        background-color: #b8d8f0;
+        color: #142b45;
+    }
+
+    /* Style rules for main content */
+    main {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 3%;
+    }
+
+    main h2 {
+        font-size: 2em;
+    }
+
+    /* Style rules for skills */
+    .skills {
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .skills:hover {
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Style rule for map */
+    #contact iframe {
+        height: 450px;
+    }
+
+    /* GitHub Link hover effect */
+    .github-link:hover {
+        background-color: #b8d8f0;
+        color: #142b45;
+    }
+
+    /* Style rules for footer */
+    footer {
+        padding: 2%;
+        font-size: 0.9em;
+    }
+
+    /* Style rules for projects */
+    .project-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .project {
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Style rule for project card hover and transfrom */
+    .project:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Style rules for table */
+    table {
+        width: 90%;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);        
+    }
+
+    th, td {
+        padding: 15px;
+    }
+
+    caption {
+        font-size: 1.5em;
+    }
+
+    /* Table row hover effect */
+    tbody tr:hover {
+        background-color: #b8d8f0;
+    }
+
+    /* Style rules for form */
+    #contact-form {
+        padding: 4%;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    form {
+        width: 70%;
+        max-width: 700px;
+    }
+
+    legend {
+        font-size: 1.5em;
+    }
+
+    #submit {
+        width: 30%;
+    }
+
+    /* Submit button hover effect */
+    #submit:hover {
+        background-color: #b8d8f0;
+        color: #142b45;
+    }
+
+    /* Style rules for social media */
+    .social {
+        margin-top: 1%;
+    }
+
+    .social img {
+        width: 40px;
+    }
+}
